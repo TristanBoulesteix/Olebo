@@ -117,3 +117,9 @@ build
 /.idea/artifacts/
 Website/src/jvmMain/resources/config.properties
 tmp_keystore.jks
+
+Website/src/jvmMain/resources/config.properties
+Website/src/jvmMain/resources/keystore.jks
+
+log.log
+log_error.log
